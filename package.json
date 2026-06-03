@@ -1,0 +1,12 @@
+{
+  "name": "evc-tx-decoder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "decode:tx": "node script/decode-tx.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.0.0"
+  }
+}
